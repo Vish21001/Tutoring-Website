@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Triumvirate Tutoring</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="main-header">
+            <h1 class="logo">Triumvirate Tutoring</h1>
+            <button id="darkModeToggle" class="btn-primary">🌙 Dark Mode</button>
+        </div>
+
+        <nav class="nav-tabs">
+            <ul>
+                <li onclick="scrollToSection('algebra1')">Algebra 1</li>
+                <li onclick="scrollToSection('algebra2')">Algebra 2</li>
+                <li onclick="scrollToSection('geometry')">Geometry</li>
+                <li onclick="scrollToSection('coding')">Coding</li>
+                <li onclick="scrollToSection('biology')">Biology</li>
+                <li onclick="scrollToSection('chemistry')">Chemistry</li>
+                <li onclick="scrollToSection('physics')">Physics</li>
+                <li onclick="scrollToSection('world-history')">World History</li>
+                <li onclick="scrollToSection('us-history')">US History</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Personal Academic Advantage</h2>
+            <p>
+                Expert tutoring in math, science, coding, and history — structured, effective, and student-focused.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('features')">Get Started</button>
+                <button class="btn-secondary" onclick="scrollToSection('features')">Explore Subjects</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <h2 class="section-title">Subjects Offered</h2>
+
+        <!-- Row 1 (4) -->
+        <div class="features-grid four">
+            <div id="algebra1" class="feature-card">
+                <h3>Algebra 1</h3>
+                <p>Foundations of algebra including equations, factoring, square roots, and quadratic concepts.</p>
+            </div>
+
+            <div id="algebra2" class="feature-card">
+                <h3>Algebra 2</h3>
+                <p>Advanced algebra with polynomials, logarithms, functions, and rational expressions.</p>
+            </div>
+
+            <div id="geometry" class="feature-card">
+                <h3>Geometry</h3>
+                <p>Proofs, congruency, trigonometry, and geometric reasoning.</p>
+            </div>
+
+            <div id="coding" class="feature-card">
+                <h3>Coding</h3>
+                <p>Programming fundamentals using HTML, Python, and computational thinking.</p>
+            </div>
+        </div>
+
+        <!-- Row 2 (5) -->
+        <div class="features-grid five">
+            <div id="biology" class="feature-card">
+                <h3>Biology</h3>
+                <p>Cell biology, genetics, ecosystems, and life sciences.</p>
+            </div>
+
+            <div id="chemistry" class="feature-card">
+                <h3>Chemistry</h3>
+                <p>Atomic structure, chemical reactions, bonding, and stoichiometry.</p>
+            </div>
+
+            <div id="physics" class="feature-card">
+                <h3>Physics</h3>
+                <p>Motion, forces, energy, waves, electricity, and magnetism.</p>
+            </div>
+
+            <div id="world-history" class="feature-card">
+                <h3>World History</h3>
+                <p>Ancient civilizations through modern global history.</p>
+            </div>
+
+            <div id="us-history" class="feature-card">
+                <h3>US History</h3>
+                <p>American history from founding to the modern era.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Ready to Excel?</h2>
+        <p>Start learning smarter with structured, high-quality tutoring.</p>
+        <button class="btn-primary">Enroll Now</button>
+    </section>
+
+</body>
+
+</html>
